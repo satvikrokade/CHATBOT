@@ -1,0 +1,9 @@
+{
+  "name": "govassist-ai",
+  "version": "1.0.0",
+  "description": "GovAssist AI - Government Services Chatbot (no external API, offline data only)",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
